@@ -1,8 +1,10 @@
 # Open D3 skill guide
 
-`open-d3-framework.skill` is the whole Open D3 framework in one file. This guide explains what's inside, how to install it, and what to say to use each part.
+`open-d3-framework-22dec2026.skill` is the whole Open D3 framework in one file. This guide explains what's inside, how to install it, and what to say to use each part.
 
-[Download the skill](../open-d3-framework.skill)
+**Version:** 1.5 | [Download the skill](https://github.com/gitwith-charles/Open-D3-Framework/raw/main/skills/open-d3-framework-22dec2026.skill)
+
+## What's inside
 
 ## What's inside
 
