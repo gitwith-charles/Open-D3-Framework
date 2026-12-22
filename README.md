@@ -2,7 +2,7 @@
 
 ### Open Discovery-Driven Delivery is an AI-assisted framework for moving from idea to shipped feature faster using Claude Code and Claude Skills with sensible guardrails.
 
-**Last Updated:** May 16, 2026  
+**Last Updated:** December 21, 2026  
 **Created By:** C W
 
 ---
@@ -119,6 +119,12 @@ Shipped Feature
 
 ---
 
+# Guides
+
+- [Build an AI dev factory](docs/build-an-ai-dev-factory.md): use four AI agents to turn a brief into a draft pull request, with a human making the final call
+
+---
+
 # What Open Discovery-Driven Delivery Is Not
 
 Open D3 is not:
@@ -152,7 +158,7 @@ Open D3 is designed for:
 # Future Evolutions
 
 Open D3 may evolve into additional layers over time, including:
-- AI agents
+- deeper AI agent workflows, building on the [AI dev factory guide](docs/build-an-ai-dev-factory.md)
 - no-code workflow systems
 - and expanded Claude Skills ecosystems
 
@@ -166,11 +172,17 @@ But the current framework is designed primarily for human-guided AI-assisted wor
 open-d3-framework/
 │
 ├── README.md
+├── CHANGELOG.md
+├── LICENSE
+├── open-d3-framework.skill
 ├── docs/
-├── skills/
-│   └── open-d3-framework.skill
-├── examples/
-└── assets/
+│   └── build-an-ai-dev-factory.md
+└── skills/
+    ├── open-d3-discovery.skill
+    ├── open-d3-orchestrator.skill
+    ├── open-d3-setup.skill
+    ├── open-d3-sync.skill
+    └── open-d3-verify.skill
 ```
 
 ---
