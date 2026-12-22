@@ -1,5 +1,10 @@
 # Changelog
 
+## December 21, 2026 — AI Dev Factory Guide
+
+- added a guide to building an AI dev factory with four agents
+- updated the README with a Guides section and the current repository structure
+
 ## May 16, 2026 — Open D3 Framework Evolution
 
 ### Framework Packaging
