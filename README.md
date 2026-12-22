@@ -2,7 +2,7 @@
 
 ### Open Discovery-Driven Delivery is an AI-assisted framework for moving from idea to shipped feature faster using Claude Code and Claude Skills with sensible guardrails.
 
-**Last Updated:** December 21, 2026  
+**Last Updated:** December 22, 2026  
 **Created By:** C W
 
 ---
@@ -87,11 +87,14 @@ The framework currently includes workflows and capabilities focused on:
 - Discovery
 - Spec Development
 - Verification
+- Execution Rules and Failure Handling
 - Workflow Synchronization
 - Orchestration
 - Setup and Context Initialization
 
 The latest Open D3 framework package bundles supporting workflow references and companion skills into a unified framework distribution.
+
+Everything is in one file: [`open-d3-framework.skill`](open-d3-framework.skill). The [skill guide](docs/open-d3-skill-guide.md) explains what's inside and how to use it.
 
 ---
 
@@ -121,6 +124,7 @@ Shipped Feature
 
 # Guides
 
+- [Open D3 skill guide](docs/open-d3-skill-guide.md): what's in the skill, how to install it, and what to say to use each part
 - [Build an AI dev factory](docs/build-an-ai-dev-factory.md): use four AI agents to turn a brief into a draft pull request, with a human making the final call
 
 ---
@@ -175,14 +179,9 @@ open-d3-framework/
 ├── CHANGELOG.md
 ├── LICENSE
 ├── open-d3-framework.skill
-├── docs/
-│   └── build-an-ai-dev-factory.md
-└── skills/
-    ├── open-d3-discovery.skill
-    ├── open-d3-orchestrator.skill
-    ├── open-d3-setup.skill
-    ├── open-d3-sync.skill
-    └── open-d3-verify.skill
+└── docs/
+    ├── build-an-ai-dev-factory.md
+    └── open-d3-skill-guide.md
 ```
 
 ---
@@ -191,11 +190,12 @@ open-d3-framework/
 
 1. Install Claude Code
 2. Add the Open D3 framework skill
-3. Start with Discovery
-4. Validate ideas early
-5. Refine into Specs
-6. Execute with Claude Code
-7. Verify, refine, and iterate
+3. Say "Help me set up Open D3"
+4. Start with Discovery
+5. Validate ideas early
+6. Refine into Specs
+7. Execute with Claude Code
+8. Verify, refine, and iterate
 
 ---
 
