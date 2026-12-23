@@ -1,8 +1,8 @@
 # Open D3 skill guide
 
-`open-d3-framework-v1.6-23dec2026.skill` is the whole Open D3 framework in one file. This guide explains what's inside, how to install it, and what to say to use each part.
+`open-d3-framework-v1-6-23dec2026.skill` is the whole Open D3 framework in one file. This guide explains what's inside, how to install it, and what to say to use each part.
 
-[Download the skill](../open-d3-framework-v1.6-23dec2026.skill)
+[Download the skill](../open-d3-framework-v1-6-23dec2026.skill)
 
 ## What's inside
 
