@@ -41,7 +41,7 @@ Use the factory after discovery, not instead of it. A vague idea gives you a wel
 - A GitHub repo with a test suite that runs from one command
 - An Anthropic API key used only for the factory, with a spend cap
 - Claude Code, to help you build it
-- Optional: the [Open D3 framework skill](../open-d3-framework-v1.6-23dec2026.skill), to work through discovery and specs before you write a brief
+- Optional: the [Open D3 framework skill](../skills/open-d3-framework-v1.6-23dec2026.skill), to work through discovery and specs before you write a brief
 - Optional: Slack, plus a small host such as Vercel, to start runs from a chat message
 
 If your project has no tests, start there. The factory relies on them to tell whether a change works.
